@@ -1,0 +1,11 @@
+src/
+tsconfig.json
+rollup.config.js
+.git/
+.github/
+*.log
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+PUBLISHING.md

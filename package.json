@@ -1,0 +1,52 @@
+{
+  "name": "capacitor-meon-ipo",
+  "version": "1.0.3",
+  "description": "Capacitor/Ionic 7 SDK for Meon IPO integration - supports Angular, React, and Vue",
+  "main": "dist/esm/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "unpkg": "dist/plugin.js",
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "npm run clean && tsc && rollup -c rollup.config.js",
+    "clean": "rimraf dist",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "capacitor",
+    "ionic",
+    "ionic7",
+    "ipo",
+    "meon",
+    "angular",
+    "react",
+    "vue",
+    "webview",
+    "sdk"
+  ],
+  "author": "Meon IPO",
+  "license": "MIT",
+  "peerDependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@rollup/plugin-node-resolve": "^15.3.0",
+    "@types/node": "^22.10.5",
+    "rimraf": "^6.0.1",
+    "rollup": "^4.28.1",
+    "typescript": "^5.7.3"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  }
+}
